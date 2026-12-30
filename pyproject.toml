@@ -1,5 +1,5 @@
 [project]
-name = "project"
+name = "bank_bot"
 version = "0.1.0"
 description = "This is a sample Python project following industry standards."
 readme = "README.md"
