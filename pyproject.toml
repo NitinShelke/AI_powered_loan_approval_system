@@ -3,7 +3,7 @@ name = "bank_bot"
 version = "0.1.0"
 description = "This is a sample Python project following industry standards."
 readme = "README.md"
-requires-python = ">=3.8"  # Changed from 3.13 for compatibility
+requires-python = ">=3.10"  # Changed from 3.13 for compatibility
 license = {text = "MIT"}
 authors = [
     { name = "Nitin Shelke", email = "shelken54@gmail.com" }
@@ -21,11 +21,16 @@ classifiers = [
 ]
 
 dependencies = [
-    "requests",   # HTTP requests handling
-    "pydantic",   # Data validation & parsing
-    "numpy",      # Numerical computing
+    "requests", # HTTP requests handling
+    "pydantic", # Data validation & parsing
+    "numpy", # Numerical computing
     "pandas",
-    "python-box"
+    "python-box",
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "langchian",
+    "langgraph",
 ]
 
 [project.optional-dependencies]
